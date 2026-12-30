@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" role="img" aria-label="Harsh Vardhan Singh, software and platform engineering">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-label="Harsh Vardhan Singh, software, platform engineering and AI/ML">
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1528"/><stop offset=".55" stop-color="#142341"/><stop offset="1" stop-color="#17274a"/></linearGradient>
  <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6395ff"/><stop offset="1" stop-color="#2c3e88"/></linearGradient>
@@ -17,8 +17,8 @@
  <text x="116" y="77" font-size="15" font-weight="bold" letter-spacing="4" fill="#90c8d6">ENGINEER / BUILDER</text>
  <text x="64" y="146" font-size="55" font-weight="800" letter-spacing="-1" fill="#f3f7ff">HARSH VARDHAN</text>
  <text x="64" y="207" font-size="55" font-weight="800" letter-spacing="-1" fill="#a7befd">SINGH</text>
- <text x="65" y="245" font-size="19" fill="#c4d4ea">Full-stack  •  Cloud  •  DevOps  •  SRE</text>
- <g font-size="12" font-weight="bold" letter-spacing="1.4" fill="#d3f5f0"><rect x="64" y="272" width="107" height="31" rx="15" fill="#1d3c4f" stroke="#5ac7d5" stroke-opacity=".65"/><text x="84" y="292">SYSTEMS</text><rect x="183" y="272" width="101" height="31" rx="15" fill="#253556" stroke="#849bf9" stroke-opacity=".7"/><text x="204" y="292">QUALITY</text><rect x="296" y="272" width="124" height="31" rx="15" fill="#253556" stroke="#849bf9" stroke-opacity=".7"/><text x="315" y="292">AUTOMATION</text></g>
+ <text x="65" y="245" font-size="19" fill="#c4d4ea">Full-stack  •  Cloud  •  DevOps  •  SRE  •  AI/ML</text>
+ <g font-size="12" font-weight="bold" letter-spacing="1.4" fill="#d3f5f0"><rect x="64" y="272" width="107" height="31" rx="15" fill="#1d3c4f" stroke="#5ac7d5" stroke-opacity=".65"/><text x="84" y="292">SYSTEMS</text><rect x="183" y="272" width="101" height="31" rx="15" fill="#253556" stroke="#849bf9" stroke-opacity=".7"/><text x="204" y="292">QUALITY</text><rect x="296" y="272" width="124" height="31" rx="15" fill="#253556" stroke="#849bf9" stroke-opacity=".7"/><text x="315" y="292">AUTOMATION</text><rect x="432" y="272" width="155" height="31" rx="15" fill="#1d3c4f" stroke="#5ac7d5" stroke-opacity=".8"/><text x="451" y="292">AI/ML AGENTS</text></g>
 </g>
 <g transform="translate(820 47)" filter="url(#shadow)" stroke-linejoin="round">
  <ellipse cx="132" cy="260" rx="155" ry="40" fill="#070b1b" opacity=".5"/>
