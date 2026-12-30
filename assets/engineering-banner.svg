@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" role="img" aria-label="Harsh Vardhan Singh, software and platform engineering">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1528"/><stop offset=".55" stop-color="#142341"/><stop offset="1" stop-color="#17274a"/></linearGradient>
+ <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6395ff"/><stop offset="1" stop-color="#2c3e88"/></linearGradient>
+ <linearGradient id="front" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#294477"/><stop offset="1" stop-color="#182b50"/></linearGradient>
+ <linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c355d"/><stop offset="1" stop-color="#0b1830"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9df9f2"/><stop offset="1" stop-color="#28b7c1"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#6279ff" stop-opacity=".34"/><stop offset="1" stop-color="#6279ff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#a8b7e5" stroke-opacity=".09"/></pattern>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="220%"><feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#010611" flood-opacity=".75"/></filter>
+</defs>
+<rect width="1200" height="350" rx="28" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="348" rx="27" fill="url(#grid)" stroke="#6f88c7" stroke-opacity=".25"/>
+<ellipse cx="916" cy="168" rx="300" ry="175" fill="url(#halo)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <path d="M64 71H102" stroke="#68e8db" stroke-width="4" stroke-linecap="round"/>
+ <text x="116" y="77" font-size="15" font-weight="bold" letter-spacing="4" fill="#90c8d6">ENGINEER / BUILDER</text>
+ <text x="64" y="146" font-size="55" font-weight="800" letter-spacing="-1" fill="#f3f7ff">HARSH VARDHAN</text>
+ <text x="64" y="207" font-size="55" font-weight="800" letter-spacing="-1" fill="#a7befd">SINGH</text>
+ <text x="65" y="245" font-size="19" fill="#c4d4ea">Full-stack  •  Cloud  •  DevOps  •  SRE</text>
+ <g font-size="12" font-weight="bold" letter-spacing="1.4" fill="#d3f5f0"><rect x="64" y="272" width="107" height="31" rx="15" fill="#1d3c4f" stroke="#5ac7d5" stroke-opacity=".65"/><text x="84" y="292">SYSTEMS</text><rect x="183" y="272" width="101" height="31" rx="15" fill="#253556" stroke="#849bf9" stroke-opacity=".7"/><text x="204" y="292">QUALITY</text><rect x="296" y="272" width="124" height="31" rx="15" fill="#253556" stroke="#849bf9" stroke-opacity=".7"/><text x="315" y="292">AUTOMATION</text></g>
+</g>
+<g transform="translate(820 47)" filter="url(#shadow)" stroke-linejoin="round">
+ <ellipse cx="132" cy="260" rx="155" ry="40" fill="#070b1b" opacity=".5"/>
+ <g stroke="#5275b0" stroke-width="1.3"><path d="M-20 202 132 136 284 202 132 270Z" fill="url(#top)"/><path d="M-20 202 132 270 132 291 -20 222Z" fill="url(#front)"/><path d="M132 270 284 202 284 222 132 291Z" fill="url(#side)"/>
+ <path d="M7 149 132 96 257 149 132 204Z" fill="url(#top)"/><path d="M7 149 132 204 132 225 7 170Z" fill="url(#front)"/><path d="M132 204 257 149 257 170 132 225Z" fill="url(#side)"/>
+ <path d="M36 95 132 53 228 95 132 138Z" fill="url(#teal)" stroke="#88eee8"/><path d="M36 95 132 138 132 160 36 117Z" fill="#227b92" stroke="#7deedc"/><path d="M132 138 228 95 228 117 132 160Z" fill="#155b78" stroke="#52bbc8"/></g>
+ <g stroke="#c3d8ff" fill="none" stroke-width="2" opacity=".7"><path d="M17 203 132 253 247 203"/><path d="M36 150 132 192 228 150"/><path d="M61 105 132 136 203 105"/><path d="M91 88 132 70 173 88 132 107Z"/></g>
+ <g fill="#bffaf1"><circle cx="43" cy="216" r="3"/><circle cx="56" cy="222" r="3"/><circle cx="42" cy="161" r="3"/><circle cx="55" cy="167" r="3"/><circle cx="69" cy="118" r="3"/></g>
+ <g font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="12" letter-spacing="1" fill="#e6f9ff"><text x="148" y="277" transform="rotate(-24 148 277)">CLOUD</text><text x="148" y="211" transform="rotate(-24 148 211)">BACKEND</text><text x="146" y="147" transform="rotate(-24 146 147)">CODE</text></g>
+</g>
+<g stroke="#66e6d4" stroke-width="1.4" fill="none" opacity=".55"><path d="M747 102H789L822 126"/><path d="M756 253H795L824 218"/><path d="M1069 48H1114V92"/><circle cx="747" cy="102" r="3" fill="#66e6d4"/><circle cx="756" cy="253" r="3" fill="#66e6d4"/><circle cx="1114" cy="92" r="3" fill="#66e6d4"/></g>
+</svg>
