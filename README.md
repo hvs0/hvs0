@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**hvs0/hvs0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/engineering-banner.svg" alt="Harsh Vardhan Singh — software engineering, cloud and DevOps" width="100%" />
 
-Here are some ideas to get you started:
+### Building reliable systems, from interfaces to infrastructure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Full-Stack Engineering • Backend • Cloud & DevOps • SRE**
+
+</div>
+
+## ⚙️ Engineering toolkit
+
+| Layer | Technologies & tools |
+| --- | --- |
+| **01 · Languages** | JavaScript · TypeScript · Python · Java · Kotlin · Dart · Rust · C++ · SQL |
+| **02 · Frontend & Mobile** | React · Next.js · React Native · Jetpack Compose · Flutter · Tauri |
+| **03 · Backend** | Node.js · Express · NestJS · Flask · FastAPI · Spring Boot · REST APIs · WebSockets · OAuth2 · JWT |
+| **04 · Data** | PostgreSQL · Supabase · MongoDB · SQLite · MySQL · Prisma |
+| **05 · Cloud & Infrastructure** | AWS · Cloudflare Workers & D1 · Docker · Kubernetes · Helm · Argo CD |
+| **06 · CI/CD & Security** | Git · GitHub Actions · Gitleaks · Trivy · Checkov · Automated security gates |
+| **07 · Observability & SRE** | Grafana · Prometheus · Alertmanager · Loki · Grafana Alloy · SLOs · Incident diagnosis |
+| **08 · Quality & Testing** | Jest · Vitest · Playwright · pytest · API and integration testing |
+
+## ◇ MORA — Coming soon
+
+**Tech stack:** Kotlin · Jetpack Compose · Flutter · Dart · TypeScript · React · PostgreSQL · Supabase · GitHub Actions
+
+## 🧭 How I build
+
+<div align="center">
+
+**DESIGN → DEVELOP → TEST → REVIEW → INTEGRATE → VERIFY**
+
+</div>
+
+I care about clear architecture, secure data access, low-latency services, maintainable code and dependable delivery.
+
