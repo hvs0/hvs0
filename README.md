@@ -12,7 +12,7 @@
 
 | Layer | Technologies & tools |
 | --- | --- |
-| **01 · Languages** | JavaScript · TypeScript · Python · Java · Kotlin · Dart · Rust · C++ · SQL |
+| **01 · Languages** | JavaScript · TypeScript · Python · Java · Go (Golang) · Kotlin · Dart · Rust · C++ · SQL |
 | **02 · Frontend & Mobile** | React · Next.js · React Native · Jetpack Compose · Flutter · Tauri |
 | **03 · Backend** | Node.js · Express · NestJS · Flask · FastAPI · Spring Boot · REST APIs · WebSockets · OAuth2 · JWT |
 | **04 · Data** | PostgreSQL · Supabase · MongoDB · SQLite · MySQL · Prisma |
