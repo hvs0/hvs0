@@ -30,6 +30,12 @@
 
 Experience building bounded, tool-using AI agents with retrieval, model integration, auditable execution, evaluation gates, and containerized APIs. Skills include Python, OpenAI-compatible APIs, offline policies, TF-IDF, logistic regression, embeddings, vector search, FastAPI, Docker and pytest.
 
+## 🧭 RepoFlow — GitHub Control Panel
+
+Visualize Git commit history and branches, inspect pull requests, and track CI/CD workflows in an account-scoped GitHub workspace.
+
+[Explore RepoFlow](https://repoflow-control-pannel.harshsingh02090.workers.dev/)
+
 ## ◇ MORA — Coming soon
 
 **Tech stack:** Kotlin · Jetpack Compose · Flutter · Dart · TypeScript · React · PostgreSQL · Supabase · GitHub Actions
